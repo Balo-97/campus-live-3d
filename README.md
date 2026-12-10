@@ -10,6 +10,14 @@ Campus Live 3D is the web companion of a larger Charlotte digital twin built in 
 
 It is an independent concept, not an official product of UNC Charlotte, Mecklenburg County, the City of Charlotte or CATS.
 
+## The paper
+
+[**Defining a Smart City**](docs/Defining%20a%20Smart%20City.pdf) (PDF, 19 pages, November 2026) is the research behind this concept. It reviews smart city definitions published from 2020 to 2026 and proposes this one:
+
+> A smart city has three parts, linked by digital data: (1) physical and digital infrastructure that senses conditions and delivers services; (2) a community that uses and shapes that infrastructure and keeps decision-making human-centered, with AI in support; and (3) outcomes that show quality of life is both good and improving, fairly and durably, in everyday conditions and in crises.
+
+The paper maps the definition onto the six pillars (Economy, Mobility, Governance, Environment, People and Living), tests Charlotte against it, and looks at how smart cities reduce the risk of natural and human-made disasters. Campus Live 3D is a small working example of its digital link on one campus: live creek gauges, buses and weather, and simulations of a flood, a game day and a rush hour to rehearse a crisis before it comes.
+
 ## What you can do
 
 - **Explore the campus:** 835 buildings with their roof steps (108 named from OpenStreetMap, the rest outlined from the LiDAR), 21,331 trees, the terrain, bridge decks, creeks and lakes, and streets whose names appear as you zoom in. Click a building, street, station, gauge, train, bus or tree for its details: use, floodplain, energy and emergency information for buildings, speed limits and lanes for streets, next departures for stations.
@@ -53,6 +61,7 @@ The page needs to be served over `http://` (it does not work from `file://`). An
 | `readings.json`, `bus_recording_2026-12-09.json` | The snapshot readings and the bus recording the data was built from |
 | `pipelines/web/` | The Python scripts that built `data/` |
 | `docs/build-notes.md` | How it was built: sources, numbers, checks and cautions |
+| `docs/Defining a Smart City.pdf` | The paper |
 | `start-server.bat`, `serve.ps1` | A local web server for Windows |
 
 The scripts in `pipelines/web/` ran inside the full Charlotte Twin project. They read inputs that are not in this repository, such as the county's LiDAR tiles, the project's OpenStreetMap extract and the twin's SUMO runs, so they show how the data was made rather than run on their own here.
@@ -60,6 +69,7 @@ The scripts in `pipelines/web/` ran inside the full Charlotte Twin project. They
 ## Licences
 
 - **Code** (`index.html`, `lib/`, `pipelines/`, the server scripts): MIT, see [LICENSE](LICENSE). `lib/map-controls.js` is adapted from three.js, also MIT ([lib/LICENSE-three.txt](lib/LICENSE-three.txt)).
+- **Paper** (`docs/Defining a Smart City.pdf`): the author's own work, not covered by the code's MIT licence.
 - **Data:** each dataset keeps its source's terms, listed in [DATA_LICENSES.md](DATA_LICENSES.md). In short:
   - Data derived from OpenStreetMap is under the ODbL, © OpenStreetMap contributors.
   - The floodplains are Mecklenburg County's, CC BY-NC-SA 4.0.
